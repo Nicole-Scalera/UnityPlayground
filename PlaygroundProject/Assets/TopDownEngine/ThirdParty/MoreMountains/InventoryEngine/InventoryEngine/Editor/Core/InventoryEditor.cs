@@ -38,7 +38,7 @@ namespace MoreMountains.InventoryEngine
 			{
 				Editor.DrawPropertiesExcluding(serializedObject, new string[] { "TargetChoiceInventory" });
 			}
-			if (InventoryTarget.InventoryType==Inventory.InventoryTypes.Equipment)
+			else
 			{
 				Editor.DrawPropertiesExcluding(serializedObject, new string[] {  });
 			}

@@ -65,6 +65,9 @@ namespace MoreMountains.TopDownEngine
 		/// if this is true, health values will be reset everytime this character is enabled (usually at the start of a scene)
 		[Tooltip("if this is true, health values will be reset everytime this character is enabled (usually at the start of a scene)")]
 		public bool ResetHealthOnEnable = true;
+		/// a feedback to play when health is restored
+		[Tooltip("a feedback to play when health is restored")]
+		public MMF_Player OnHealFeedback;
 
 		[MMInspectorGroup("Damage", true, 6)]
 
@@ -1027,6 +1030,7 @@ namespace MoreMountains.TopDownEngine
 			{
 				SetHealth(Mathf.Min (CurrentHealth + health,MaximumHealth));	
 			}
+			OnHealFeedback?.PlayFeedbacks(this.transform.position, health);
 			UpdateHealthBar(true);
 		}
 		

@@ -326,6 +326,8 @@ namespace MoreMountains.TopDownEngine
 					TargetRoom.VirtualCamera.Priority = 10;	
 				}
 				#endif
+				
+				MMCameraEvent.Trigger(MMCameraEventTypes.RefreshRotation);
 				MMSpriteMaskEvent.Trigger(MoveMaskMethod, (Vector2)TargetRoom.RoomColliderCenter, TargetRoom.RoomColliderSize, MoveMaskDuration, MoveMaskCurve);
 			}
 			#endif

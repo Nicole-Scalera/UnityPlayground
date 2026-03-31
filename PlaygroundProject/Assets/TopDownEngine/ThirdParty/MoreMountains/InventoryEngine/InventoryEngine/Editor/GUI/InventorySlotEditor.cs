@@ -6,7 +6,7 @@ using MoreMountains.InventoryEngine;
 
 namespace MoreMountains.InventoryEngine
 {
-	[CustomEditor(typeof(InventorySlot))]
+	[CustomEditor(typeof(InventorySlot), true)]
 	public class InventorySlotEditor : UnityEditor.UI.ButtonEditor 
 	{
 		protected SerializedProperty _movedSprite;

@@ -535,9 +535,12 @@ namespace MoreMountains.InventoryEngine
 			// equip or use
 			if (_equipOrUseKeyPressed)
 			{
-				if (CurrentlySelectedInventorySlot.CurrentItem != null && CurrentlySelectedInventorySlot.CurrentItem.DisplayProperties.AllowEquipUseShortcut)
+				if (CurrentlySelectedInventorySlot != null)
 				{
-					EquipOrUse();
+					if (CurrentlySelectedInventorySlot.CurrentItem != null && CurrentlySelectedInventorySlot.CurrentItem.DisplayProperties.AllowEquipUseShortcut)
+					{
+						EquipOrUse();
+					}	
 				}
 			}
 

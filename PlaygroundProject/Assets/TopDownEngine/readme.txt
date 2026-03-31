@@ -1,5 +1,5 @@
 TopDown Engine
-v4.4
+v4.5
 
 The TopDown Engine is a complete Unity 2D and 3D top down game engine.
 Basically it'll allow you to create your own top down game.

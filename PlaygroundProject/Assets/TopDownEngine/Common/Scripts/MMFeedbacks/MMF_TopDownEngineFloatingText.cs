@@ -13,6 +13,7 @@ namespace MoreMountains.TopDownEngine
 	/// You'll find such prefabs already made in the MMTools/Tools/MMFloatingText/Prefabs folder, but feel free to create your own.
 	/// </summary>
 	[AddComponentMenu("")]
+	[System.Serializable]
 	[FeedbackPath("UI/TopDown Engine Floating Text")]
 	[FeedbackHelp("This feedback lets you trigger the appearance of a floating text, that will reflect the damage done to the target Health component." +
 	              "This requires that a MMFloatingTextSpawner be correctly setup in the scene, otherwise nothing will happen." +

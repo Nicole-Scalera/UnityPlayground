@@ -12,6 +12,7 @@ namespace MoreMountains.Feedbacks
 	/// This feedback lets you dilate a TMP text over time
 	/// </summary>
 	[AddComponentMenu("")]
+	[System.Serializable]
 	[FeedbackHelp("This feedback lets you dilate a TMP text over time.")]
 	#if MM_UGUI2
 	[FeedbackPath("TextMesh Pro/TMP Dilate")]

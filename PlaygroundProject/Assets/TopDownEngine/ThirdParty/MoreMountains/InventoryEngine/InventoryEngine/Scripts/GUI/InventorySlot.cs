@@ -125,6 +125,7 @@ namespace MoreMountains.InventoryEngine
 		public virtual void DisableIconAndQuantity()
 		{
 			IconImage.gameObject.SetActive(false);
+			QuantityText.gameObject.SetActive(false);
 		}
 
 		/// <summary>
