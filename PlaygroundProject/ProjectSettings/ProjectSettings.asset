@@ -890,7 +890,7 @@ PlayerSettings:
   cloudProjectId: 017801a7-a662-43b0-953e-bcab8d9ec416
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: 
+  projectName: PlaygroundProject
   organizationId: atomic-atlas
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 1
